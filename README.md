@@ -11,31 +11,39 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   3. 16 GB of RAM (integrated graphics recommend 2 GB or more)
   4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
   
-## PROCEDURE
+## PROCEDURE:
+## Step 1: Start a New Sketch
+Create a new design, set the units to mm, and start a sketch on the XY plane. Use the origin as the center of the part.
 
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+## Step 2: Draw the Concentric Circles
+At the origin, draw three concentric circles with diameters Ø30 mm, Ø42 mm, and Ø60 mm. These form the center opening and the inner and outer boundaries of the central ring.
+<img width="1658" height="1311" alt="Screenshot 2026-11-27 090816" src="https://github.com/user-attachments/assets/72d86cc7-7053-4007-b579-e1c7fcb620e0" />
 
-![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
+ 
+## Step 3: Sketch One Radial Section
+At the top of the ring, sketch one narrow spoke and its adjoining outer section. Set the spoke width to 6 mm and align the section with the vertical centerline.
+<img width="1005" height="884" alt="Screenshot 2026-11-27 092312" src="https://github.com/user-attachments/assets/c196161f-4498-490e-b22a-65a0fe9a96ef" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
+## Step 4: Circular-Pattern the Section
+Choose Sketch → Circular Pattern. Select the spoke and adjoining section, set the pattern center to the origin, and create 6 instances over 360°.
+<img width="1410" height="1314" alt="Screenshot 2026-11-27 090921" src="https://github.com/user-attachments/assets/8f496084-2a04-4387-bbe8-2dc9fe6981c7" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
+## Step 5: Draw the Outer Circular Pads
+draw a lie above both x and y axis for mirroring.choose one side and sketch two outer pads including half outer circle.
+<img width="1212" height="1197" alt="Screenshot 2026-11-27 091120" src="https://github.com/user-attachments/assets/70431b1f-9d48-42e1-b09b-3fd4268c1a97" />
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
+## mirroring with respect to x axis :
+select the sketch to mirror and select the mirror axis as X and press enter
+<img width="1365" height="1458" alt="Screenshot 2026-11-27 091140" src="https://github.com/user-attachments/assets/dd746208-bb23-41c2-bb41-633220b98a6e" />
 
-7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
 
-![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
+## mirroring with respect to y axis:
 
-![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
+select the entire sketch and select the mirror axis as y and press enter. our sketch is completed now 
+<img width="1581" height="1291" alt="Screenshot 2026-11-27 091226" src="https://github.com/user-attachments/assets/7cd88de6-45cd-436e-adbc-2d7f26202871" />
 
 
 ## SKETCHS
